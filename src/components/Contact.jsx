@@ -61,7 +61,7 @@ const Contact = () => {
             </div>
             <div className="mb-4">
               <FaPhone className="inline-block text-[#f86cf8] mr-2" />
-              <span>+91 9876543210</span>
+              <span>+91 6265988279</span>
             </div>
             <div className="mb-4">
               <FaMapMarkedAlt className="inline-block text-[#f86cf8] mr-2" />
