@@ -20,7 +20,7 @@ const Navbar = () => {
           <a href="#about" className="hover:text-gray-400">
             About Me
           </a>
-          <a href="#project" className="hover:text-gray-400">
+          <a href="#projects" className="hover:text-gray-400">
             Projects
           </a>
         
@@ -54,7 +54,7 @@ const Navbar = () => {
           <a href="#about" className="hover:text-gray-400" onClick={() => setIsOpen(false)}>
             About Me
           </a>
-          <a href="#project" className="hover:text-gray-400" onClick={() => setIsOpen(false)}>
+          <a href="#projects" className="hover:text-gray-400" onClick={() => setIsOpen(false)}>
             Projects
           </a>
           <a href="#contact" className="hover:text-gray-400" onClick={() => setIsOpen(false)}>
