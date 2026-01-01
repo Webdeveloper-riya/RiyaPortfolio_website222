@@ -9,7 +9,7 @@ const Footer = () => {
           <div className="flex-1 mb-4 md:mb-0">
             <h3 className="text-2xl font-bold mb-2">Riya</h3>
             <p className="text-gray-400">
-             Full-Stack Developer passionate about building modern, responsive, and user-friendly web applications.
+              Full-Stack Developer passionate about building modern, responsive, and user-friendly web applications.
             </p>
           </div>
           <div className="flex-1 w-full">
@@ -48,7 +48,7 @@ const Footer = () => {
             <a href="#" className="text-gray-400 hover:text-white">
               <FaLinkedin />
             </a>
-            <a href="#" className="text-gray-400 hover:text-white">
+            <a href="https://github.com/RiyaPuse" className="text-gray-400 hover:text-white">
               <FaGithub />
             </a>
           </div>
